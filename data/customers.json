@@ -1,0 +1,11 @@
+[ {
+  "id" : 1,
+  "createdAt" : [ 2025, 12, 31, 12, 26, 28, 204269000 ],
+  "updatedAt" : [ 2025, 12, 31, 12, 26, 28, 204285000 ],
+  "version" : null,
+  "customerId" : "CUST-67890",
+  "name" : "Test Customer",
+  "email" : "test@example.com",
+  "phone" : null,
+  "isActive" : true
+} ]
